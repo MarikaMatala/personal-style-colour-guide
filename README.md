@@ -6,6 +6,13 @@
 
 **Portfolio:** https://marikamatala.github.io/tyonaytteet.html#personal-style-colour-guide
 
+
+## Automated checks
+
+[![Website quality checks](https://github.com/MarikaMatala/personal-style-colour-guide/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/MarikaMatala/personal-style-colour-guide/actions/workflows/quality-checks.yml)
+
+GitHub Actions checks HTML validity, JavaScript syntax, browser interactions, and local page links. Playwright runs the main guide, colour-family builder and legal page in Chromium; axe-core checks WCAG-related accessibility rules and fails on serious or critical findings. Automated scans are a baseline, not a complete accessibility audit.
+
 [Suomeksi](#suomeksi) · [In English](#in-english)
 
 ---
