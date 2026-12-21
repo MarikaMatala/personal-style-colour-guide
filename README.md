@@ -2,49 +2,43 @@
 
 **A bilingual demo for personal colour exploration and style inspiration.**
 
-- **Live demo:** [Open the guide](https://marikamatala.github.io/personal-style-colour-guide/)
-- **Portfolio:** [View the project](https://marikamatala.github.io/tyonaytteet.html#personal-style-colour-guide)
+<p>
+  <a href="https://marikamatala.github.io/personal-style-colour-guide/"><img src="https://img.shields.io/badge/Live%20Demo-Open%20the%20guide-8E3F27?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Open live demo"></a>
+  <a href="https://github.com/MarikaMatala/personal-style-colour-guide/issues"><img src="https://img.shields.io/badge/Development-GitHub%20Issues-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub issues"></a>
+</p>
 
-> **Status:** Early browser prototype. The current experience is a manual, user-guided colour exploration demo—not an automated or image-based colour analysis service.
+> **Status:** Early browser prototype. This is a manual, user-guided colour exploration demo—not an automated or image-based colour analysis service.
 
-## About the project
+## About
 
-Personal Style & Colour Guide helps users explore colour characteristics and find inspiration for clothing, makeup, hair and accessories. Users select options describing their own features and receive indicative suggestions. The aim is to offer ideas and information, not strict rules.
+The guide helps users explore colour characteristics and find inspiration for clothing, makeup, hair and accessories. It is also a practical work sample for frontend development, UI/UX, accessibility, bilingual content and iterative testing.
 
-The project is also a practical work sample for frontend development, UI/UX, accessibility, bilingual content and iterative testing.
+## Try the demo
+
+1. Open the [live guide](https://marikamatala.github.io/personal-style-colour-guide/).
+2. Choose Finnish or English.
+3. Follow the prompts and select the options that best describe your preferences and features.
+4. Explore the indicative palette and style suggestions.
+
+No account or installation is required. Palette selections use the browser's local storage. Suggestions are for inspiration, not definitive analysis; do not enter sensitive information.
 
 ## Current implementation
 
 - Finnish and English interface content.
 - Browser-based interactive palette prototype.
-- HTML, CSS and JavaScript implementation.
+- HTML, CSS and JavaScript.
 - Responsive layout and accessibility improvements under development.
-- Palette selections use the browser's local storage. Do not enter sensitive information.
 
-Several advanced analysis and styling ideas remain planned; see [Issues](https://github.com/MarikaMatala/personal-style-colour-guide/issues).
+## My role and technology
 
-## My role
+I defined the concept and user-facing goals, planned the information structure, designed the interface in Figma, implemented the first browser prototype and prepared bilingual content.
 
-I defined the concept and user-facing goals, planned the information structure, designed the interface in Figma, implemented the first browser prototype, prepared bilingual content and work on responsive presentation, accessibility, palette interactions and testing.
+**Technology:** HTML, CSS, JavaScript, Figma, GitHub Pages, GitHub Actions, Playwright and axe-core.
 
-## Technology
+## Quality and design principles
 
-HTML · CSS · JavaScript · Figma · GitHub Pages · GitHub Actions
+Automated checks cover HTML, JavaScript syntax, browser interactions and local links. Playwright tests selected flows in Chromium, and axe-core checks selected accessibility rules. Automated scans are not a complete accessibility audit.
 
-## Automated checks
+Colour suggestions are presented as flexible inspiration. Users can skip questions and choose options that do not fit predefined categories; colour is not treated as the only way to communicate information.
 
-[![Website quality checks](https://github.com/MarikaMatala/personal-style-colour-guide/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/MarikaMatala/personal-style-colour-guide/actions/workflows/quality-checks.yml)
-
-The workflow checks HTML, JavaScript syntax, browser interactions and local links. Playwright tests selected flows in Chromium, and axe-core checks selected accessibility rules. Automated scans are not a complete accessibility audit.
-
-## Design principles
-
-- Treat colour suggestions as inspiration, not definitive analysis.
-- Avoid presenting one feature, such as vein colour, as a reliable standalone indicator.
-- Let users skip questions and choose options that do not fit predefined categories.
-- Do not treat colour as the only way to communicate information.
-- Consider different skin tones, features and individual preferences respectfully.
-
-## Privacy and security
-
-See [SECURITY.md](SECURITY.md) for the demo's data-handling boundaries and responsible vulnerability reporting. The prototype is not a professional colour-analysis service.
+See [SECURITY.md](SECURITY.md) for data-handling boundaries and responsible vulnerability reporting.
