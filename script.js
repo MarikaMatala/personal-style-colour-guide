@@ -212,10 +212,6 @@ function setLanguage(nextLanguage) {
   });
 
   languageButton.textContent = nextLanguage === "fi" ? "EN" : "FI";
-  languageButton.setAttribute(
-    "aria-label",
-    nextLanguage === "fi" ? "Switch language to English" : "Vaihda kieleksi suomi"
-  );
   document.title = "Personal Style & Colour Guide";
   if (lastGeneratedResult && lastGeneratedProfile) {
     renderResultDescription(lastGeneratedResult, lastGeneratedProfile, translations[nextLanguage]);
