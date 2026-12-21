@@ -3,6 +3,7 @@
     "html-validate:recommended"
   ],
   "rules": {
-    "form-dup-name": "off"
+    "form-dup-name": "off",
+    "prefer-native-element": "off"
   }
 }
