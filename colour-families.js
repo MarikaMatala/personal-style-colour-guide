@@ -69,7 +69,6 @@ function setFamilyLanguage(lang){
  document.querySelectorAll("[data-copy]").forEach(el=>{const key=el.dataset.copy;if(copy[lang][key])el.innerHTML=copy[lang][key]});
  document.querySelectorAll("[data-placeholder]").forEach(el=>el.placeholder=copy[lang][el.dataset.placeholder]);
  document.getElementById("family-language").textContent=lang==="fi"?"EN":"FI";
- document.getElementById("family-language").setAttribute("aria-label",lang==="fi"?"Switch language to English":"Vaihda kieleksi suomi");
  const familyInfo=document.getElementById("builder-family-info-button");
  const colourInfo=document.getElementById("builder-colour-info-button");
  if(familyInfo)familyInfo.setAttribute("aria-label",lang==="fi"?"Lisätietoa väriperheen valinnasta":"More information about choosing a colour family");
