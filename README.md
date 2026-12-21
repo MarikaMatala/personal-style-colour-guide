@@ -11,6 +11,19 @@
 ---
 
 
+## My role and responsibilities
+
+I am the project owner and creator of this portfolio prototype. My responsibilities include defining the concept and user-facing goals, planning the information structure, designing the interface in Figma, implementing the first browser prototype with HTML, CSS and JavaScript, and preparing the Finnish and English content. I also work on responsive presentation, accessibility considerations, palette interactions, documentation and iterative testing.
+
+This is an independent learning and portfolio project. I use AI tools as development and learning support, as described below, and review their suggestions rather than treating generated output as automatically correct. The published prototype is not a finished colour-analysis service: several analysis and styling features described in the roadmap remain planned work.
+
+## Screenshots and demo
+
+- **Live demo:** [Personal Style & Colour Guide](https://marikamatala.github.io/personal-style-colour-guide/)
+- **Portfolio overview:** [Project in my portfolio](https://marikamatala.github.io/tyonaytteet.html#personal-style-colour-guide)
+- Screenshots: the live prototype is the current visual reference; a separate screenshot gallery is not currently maintained in this README.
+
+
 ## Security and privacy
 
 The demo's data-handling boundaries and responsible vulnerability-reporting guidance are documented in [SECURITY.md](SECURITY.md). The palette builder uses this browser's local storage; avoid entering sensitive information.
