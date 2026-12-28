@@ -41,4 +41,4 @@ Automated checks cover HTML, JavaScript syntax, browser interactions and local l
 
 Colour suggestions are presented as flexible inspiration. Users can skip questions and choose options that do not fit predefined categories; colour is not treated as the only way to communicate information.
 
-See [SECURITY.md](SECURITY.md) for data-handling boundaries and responsible vulnerability reporting.
+See the [project roadmap](ROADMAP.md) for implemented milestones, design rationale and potential improvements, and the [changelog](CHANGELOG.md) for recorded changes. See [SECURITY.md](SECURITY.md) for data-handling boundaries and responsible vulnerability reporting.
