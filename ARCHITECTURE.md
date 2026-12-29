@@ -14,7 +14,22 @@ flowchart TD
   Legal["legal.html"] --> HTML
   Tests["Automated tests"] --> CI["GitHub Actions"]
   CI --> Checks["HTML / JS / browser / accessibility checks"]
+  click HTML "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/index.html" "Open index.html" _blank
+  click CSS "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/style.css" "Open style.css" _blank
+  click Main "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/script.js" "Open script.js" _blank
+  click Profile "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/profile-expansions.js" "Open profile-expansions.js" _blank
+  click FamiliesPage "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/colour-families.html" "Open colour-families.html" _blank
+  click Families "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/colour-families.js" "Open colour-families.js" _blank
+  click Storage "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/script.js" "Open script.js" _blank
+  click Legal "https://github.com/MarikaMatala/personal-style-colour-guide/blob/main/legal.html" "Open legal.html" _blank
+  click Tests "https://github.com/MarikaMatala/personal-style-colour-guide/tree/main/tests/" "Open tests/" _blank
+  click CI "https://github.com/MarikaMatala/personal-style-colour-guide/tree/main/.github/workflows/" "Open .github/workflows/" _blank
+  click Checks "https://github.com/MarikaMatala/personal-style-colour-guide/tree/main/.github/workflows/" "Open .github/workflows/" _blank
 ```
+
+## Interactive diagram
+
+Select a diagram node to open its corresponding source file, folder or project page in GitHub. Links open in a new tab.
 
 ## Component map
 
