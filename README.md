@@ -9,6 +9,11 @@
 
 > **Status:** Early browser prototype. This is a manual, user-guided colour exploration demo—not an automated or image-based colour analysis service.
 
+
+## Architecture
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for a Mermaid architecture diagram, component map and data-flow notes.
+
 ## About
 
 The guide helps users explore colour characteristics and find inspiration for clothing, makeup, hair and accessories. It is also a practical work sample for frontend development, UI/UX, accessibility, bilingual content and iterative testing.
